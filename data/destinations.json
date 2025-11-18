@@ -1,0 +1,77 @@
+[
+  {
+    "id": "exhibition",
+    "name": "محل نمایش",
+    "lat": 31.833287027990025,
+    "lng": 54.35686790091676,
+    "type": "booth",
+    "keywords": ["نمایش", "صحنه"],
+    "description": "محل اصلی برگزاری نمایش‌ها و ارائه‌های رویداد. برنامه‌های جذاب و متنوعی در طول روز در این مکان برگزار می‌شود.",
+    "images": [
+      "https://picsum.photos/seed/exhibition1/400/300",
+      "https://picsum.photos/seed/exhibition2/400/300"
+    ]
+  },
+  {
+    "id": "booths",
+    "name": "غرفه ها",
+    "lat": 31.83478689849868,
+    "lng": 54.35738553749179,
+    "type": "booth",
+    "keywords": ["غرفه"],
+    "description": "مجموعه‌ای از غرفه‌های متنوع که شرکت‌کنندگان آخرین دستاوردها و محصولات خود را به نمایش گذاشته‌اند.",
+    "images": [
+      "https://picsum.photos/seed/booths1/400/300",
+      "https://picsum.photos/seed/booths2/400/300"
+    ]
+  },
+  {
+    "id": "food_area",
+    "name": "محل غذا",
+    "lat": 31.833740199007394,
+    "lng": 54.35535757251214,
+    "type": "food",
+    "keywords": ["غذا", "رستوران", "بوفه"],
+    "description": "برای یک استراحت کوتاه و صرف نوشیدنی یا غذای خوشمزه به این بخش مراجعه کنید. گزینه‌های متنوعی برای هر سلیقه‌ای وجود دارد.",
+    "images": [
+      "https://picsum.photos/seed/food1/400/300",
+      "https://picsum.photos/seed/food2/400/300"
+    ]
+  },
+  {
+    "id": "mosque",
+    "name": "مسجد",
+    "lat": 31.834499022010235,
+    "lng": 54.357650861191274,
+    "type": "mosque",
+    "keywords": ["نمازخانه"],
+    "description": "فضایی آرام و معنوی برای عبادت و استراحت.",
+    "images": [
+      "https://picsum.photos/seed/mosque1/400/300"
+    ]
+  },
+  {
+    "id": "parking1",
+    "name": "پارکینگ یک",
+    "lat": 31.83577510668651,
+    "lng": 54.3577769250262,
+    "type": "parking",
+    "keywords": ["پارکینگ", "ماشین"],
+    "description": "پارکینگ شماره یک، واقع در بخش شمالی محوطه رویداد.",
+    "images": [
+      "https://picsum.photos/seed/parking1/400/300"
+    ]
+  },
+  {
+    "id": "parking2",
+    "name": "پارکینگ دو",
+    "lat": 31.834337231444948,
+    "lng": 54.358844444221,
+    "type": "parking",
+    "keywords": ["پارکینگ", "خودرو"],
+    "description": "پارکینگ شماره دو، با دسترسی آسان به ورودی اصلی.",
+    "images": [
+      "https://picsum.photos/seed/parking2/400/300"
+    ]
+  }
+]

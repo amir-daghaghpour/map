@@ -1,0 +1,7 @@
+{
+  "name": "Smart Campus Navigator",
+  "description": "An intelligent pop-up map engine for university campuses that provides routing to specific destinations or finds the nearest points of interest. It features a Gemini-powered chatbot for natural language queries.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
